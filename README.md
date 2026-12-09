@@ -27,10 +27,9 @@ Save the following markdown as README.md in the root of the personal profile rep
 
 # Dr. Mahdi Eslami | Senior AI/ML Scientist & R&D Lead
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin)](www.linkedin.com/in/eslami-mahdi)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin)](https://linkedin.com/in/eslsmi-mahdi)
 [![Google Scholar](https://img.shields.io/badge/Google_Scholar-Citations-4285F4?style=flat-square&logo=google-scholar)](https://scholar.google.com/citations?user=mahdieslami)
 [![Email](https://img.shields.io/badge/Email-Contact_Direct-1E293B?style=flat-square&logo=gmail)](mailto:contact@mahdieslami.net)
-[![Website](https://img.shields.io/badge/Website-mahdieslami.net-0F172A?style=flat-square&logo=firefox)](https://mahdieslami.net)
 [![Location](https://img.shields.io/badge/Status-EU_Blue_Card_Eligible-10B981?style=flat-square)](#)
 
 Applied AI/ML Scientist and R&D Lead holding a Ph.D. with over a decade of experience bridging theoretical deep learning, medical imaging informatics (EU MDR / IEC 62304 standards), and production-grade edge inference systems. Specializing in 3D volumetric medical imaging (CT/MRI), biosignal time-series analysis (ECG/PPG/EEG), and deterministic sub-80ms edge computer vision.
