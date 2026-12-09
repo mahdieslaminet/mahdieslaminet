@@ -27,7 +27,8 @@ Save the following markdown as README.md in the root of the personal profile rep
 
 # Dr. Mahdi Eslami | Senior AI/ML Scientist & R&D Lead
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin)](https://linkedin.com/in/eslsmi-mahdi)
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin)](https://www.linkedin.com/in/eslami-mahdi)
 [![Google Scholar](https://img.shields.io/badge/Google_Scholar-Citations-4285F4?style=flat-square&logo=google-scholar)](https://scholar.google.com/citations?user=mahdieslami)
 [![Email](https://img.shields.io/badge/Email-Contact_Direct-1E293B?style=flat-square&logo=gmail)](mailto:contact@mahdieslami.net)
 [![Location](https://img.shields.io/badge/Status-EU_Blue_Card_Eligible-10B981?style=flat-square)](#)
